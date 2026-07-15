@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: User guide
+    url: https://github.com/nisalajurianze/AutoScheduler/blob/main/docs/USER_GUIDE.md
+    about: Read the complete scheduling and task-management guide.
+  - name: Troubleshooting
+    url: https://github.com/nisalajurianze/AutoScheduler/blob/main/docs/TROUBLESHOOTING.md
+    about: Check common installation, scheduling, app, and network solutions.
+  - name: Product website
+    url: https://auto-scheduler-cyan.vercel.app
+    about: Download Auto Scheduler and review the current release.

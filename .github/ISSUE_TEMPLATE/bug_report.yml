@@ -1,0 +1,79 @@
+name: Bug report
+description: Report a reproducible Auto Scheduler problem
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a problem. Remove personal or sensitive information before submitting.
+  - type: input
+    id: version
+    attributes:
+      label: Auto Scheduler version
+      placeholder: 1.0.3
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and build
+      placeholder: Windows 11 24H2, build ...
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Installation or update
+        - Schedule creation
+        - Task execution
+        - Close software
+        - Routine or condition
+        - Scheduled tasks
+        - History
+        - Network App rules
+        - Network Adapter lock
+        - Windows Update control
+        - Uninstall
+        - User interface
+        - Documentation
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the shortest reliable sequence that shows the problem.
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior and History message
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add safe screenshots or non-sensitive log excerpts when useful.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Safety check
+      options:
+        - label: I removed passwords, tokens, private paths, and unrelated personal information.
+          required: true
+        - label: I checked the troubleshooting guide for this problem.
+          required: true

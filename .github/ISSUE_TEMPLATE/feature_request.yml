@@ -1,0 +1,40 @@
+name: Feature request
+description: Propose a focused Auto Scheduler improvement
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Explain the user problem first. A focused workflow is easier to evaluate than a broad feature list.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What task is difficult or impossible today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe the controls, expected result, and how the user can undo the change.
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safety and edge cases
+      description: Consider unsaved work, administrator permissions, failed tasks, network loss, and recovery.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope check
+      options:
+        - label: This request describes one focused workflow.
+          required: true
+        - label: I reviewed the current feature reference and known limitations.
+          required: true
